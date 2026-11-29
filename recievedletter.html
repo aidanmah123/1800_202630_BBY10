@@ -10,11 +10,17 @@
 </head>
 <body>
     <site-navbar></site-navbar>
-    <main class="capsules-container">
+
+    <main class="container">
+        <header class="page-header">
+
         <h1>Received Capsules</h1>
-        <p id="capsuleStatus" role="status" aria-live="polite">Loading received letters...</p>
+        <p id="capsuleStatus" class="status-text" role="status" aria-live="polite">Loading received letters...</p>
+
+        </header>
         <ul id="capsuleList" class="capsule-list" aria-label="Received letters"></ul>
     </main>
+
     <script type="module" src="./src/recieved.js"></script>
 </body>
 </html>
