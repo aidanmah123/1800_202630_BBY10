@@ -38,6 +38,7 @@ function renderLetters(snapshot) {
         return;
     }
     capsuleStatus.textContent = `${letters.length} received ${letters.length === 1 ? "letter" : "letters"}`;
+    capsuleStatus.className = "status-text";
 
     for (const letter of letters) {
         const item = document.createElement("li");

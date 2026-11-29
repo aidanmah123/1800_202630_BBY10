@@ -295,6 +295,11 @@ site-navbar.auth-page-navbar #signOutBtn {
     color: #245c49;
 }
 
+.home-page .hero h1 {
+    font-size: clamp(12px, 4vw, 32px);
+    white-space: nowrap;
+}
+
 .home-page .hero p {
     margin: 0;
     color: #666;
@@ -461,13 +466,6 @@ body:has(#lockCapsule) #lockCapsule:hover:not(:disabled) {
     background: #009e5e;
 }
 
-@media (max-width: 600px) {
-    body:has(#lockCapsule)>.card {
-        margin: 24px auto;
-    }
-}
-
-
 :root {
     --bg-color: #f7f2eb;
     --nav-bg: #ebe5d9;
@@ -559,7 +557,7 @@ body {
 }
 
 .capsule-list {
-    list-style-type: none; 
+    list-style-type: none;
     padding: 0;
     margin: 0;
     display: flex;
@@ -583,7 +581,8 @@ body {
     color: var(--primary-green);
 }
 
-.capsule-recipient {
+.capsule-recipient,
+.capsule-sender {
     font-size: 0.95rem;
     color: var(--text-muted);
     margin: 0 0 16px 0;
@@ -605,10 +604,10 @@ body {
     margin: 0;
     padding-top: 16px;
     border-top: 1px solid var(--card-border);
-  }
+}
 
 .video-container h1,
-.video-container > p:not(.construction-notice),
+.video-container>p:not(.construction-notice),
 #videoForm,
 #videoStatus {
     display: none;
@@ -618,4 +617,10 @@ body {
     margin: 15vh auto 0;
     text-align: center;
     font-size: 2rem;
+}
+
+@media (max-width: 600px) {
+    body:has(#lockCapsule)>.card {
+        margin: 24px auto;
+    }
 }
