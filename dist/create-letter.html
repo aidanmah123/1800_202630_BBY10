@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Letter - Time Capsule</title>
+  <script type="module" crossorigin src="/assets/create-letter-BtujstS_.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/authentication-3EDl4c-5.js">
+  <link rel="modulepreload" crossorigin href="/assets/bootstrap.esm-82v6EwEu.js">
+  <link rel="modulepreload" crossorigin href="/assets/site-navbar-jRUi5sbt.js">
+  <link rel="stylesheet" crossorigin href="/assets/authentication-DBkz-poX.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-BJ12948J.css">
+</head>
+
+<body class="letter-page">
+  <site-navbar></site-navbar>
+
+  <main class="letter-container">
+    <div class="row align-items-center g-0 mb-3">
+      <div class="col-2">
+      <a href="./box-creation.html" class="btn btn-light text-primary rounded-circle fs-3 lh-1 p-2"
+        aria-label="Back to letter">
+        <div aria-hidden="true">←</div>
+      </a>
+      </div>
+      <h1 class="col-8 h4 text-center mb-0">Create a Letter</h1>
+    </div>
+
+    <p>Write a message for someone or your future self.</p>
+    
+    <form id="letterForm">
+      <label for="letterTitle">Letter Title:</label>
+      <input type="text" id="letterTitle" placeholder="Enter a title" required />
+
+      <label for="letterMessage">Your Message:</label>
+      <textarea id="letterMessage" placeholder="Write your letter here..." rows="8" required></textarea>
+
+      <label for="letterUpload">Upload Image:</label>
+      <input type="file" id="letterUpload" accept="image/jpeg,image/png,image/webp" />
+      <p role="status">
+        <strong id="photoLabel">Photo:</strong>
+        <span id="photoNameDisplay">No photo selected.</span>
+      </p>
+      <button type="submit">Create</button>
+    </form>
+
+    <p id="letterStatus" role="status"></p>
+  </main>
+
+</body>
+
+</html>

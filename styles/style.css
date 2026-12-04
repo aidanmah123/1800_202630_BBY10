@@ -184,6 +184,8 @@ site-navbar.auth-page-navbar #signOutBtn {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
+    white-space: nowrap;
+    font-size: 16px;
 }
 
 .box-page .box-option {

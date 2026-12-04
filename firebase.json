@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "target": "capsule",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+    
+  }
+}
