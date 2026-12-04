@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "bby10-40823"
+  },
+  "targets": {
+    "bby10-40823": {
+      "hosting": {
+        "capsule": [
+          "time-capsule-bby10"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

@@ -1,0 +1,1 @@
+import{k as o,o as i}from"./authentication-3EDl4c-5.js";import"./bootstrap.esm-82v6EwEu.js";/* empty css              */console.log("Firebase initialized:",o.options.projectId);function a(){i(function(e){const t=document.getElementById("name-goes-here");if(t)if(e){const n=e.displayName||e.email;t.textContent=n+"!"}else t.textContent=""})}a();

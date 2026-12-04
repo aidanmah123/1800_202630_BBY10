@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Memories Box</title>
+    <meta name="comp1800 template" content="My 1800 App">
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Other libraries go here -->
+  <script type="module" crossorigin src="/assets/calendar-C6oG50T2.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/assets/authentication-3EDl4c-5.js">
+  <link rel="modulepreload" crossorigin href="/assets/bootstrap.esm-82v6EwEu.js">
+  <link rel="modulepreload" crossorigin href="/assets/main-CBVgrcQa.js">
+  <link rel="stylesheet" crossorigin href="/assets/authentication-DBkz-poX.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-BJ12948J.css">
+</head>
+
+<body>
+
+    <!------------------------------>
+    <!-- Your HTML Layout go here -->
+    <!------------------------------>
+    <!-- Stuff for body goes here -->
+
+    <section class="container my-5" style="max-width: 600px;">
+        <div class="card border-0 shadow-sm p-4">
+
+            <div class="row align-items-center g-0 mb-3">
+                <div class="col-2">
+                    <a href="./create-letter.html" class="btn btn-light text-primary rounded-circle fs-3 lh-1 p-2"
+                        aria-label="Back to letter">
+                        <div aria-hidden="true">←</div>
+                    </a>
+                </div>
+
+                <h2 class="col-8 h5 text-center text-primary mb-0">
+                    Set Unlock Date & Recipient
+                </h2>
+
+                <div class="col-2"></div>
+            </div>
+
+            <p class="text-muted small">Choose the recipient and the future date when this time capsule will be open.
+            </p>
+
+            <form id="calendarForm">
+
+                <div class="mb-4">
+                    <label for="unlockDate" class="form-label fw-bold">Select Date & Time</label>
+                    <input type="datetime-local" class="form-control form-control-lg" id="unlockDate" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="recipientEmail" class="form-label fw-bold">
+                        Recipient Email (Or Your Email)
+                    </label>
+                    <input type="email" id="recipientEmail" class="form-control" placeholder="name@example.com"
+                        required>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">
+                    <i class="bi bi-check-circle me-1"></i> Save Unlock Date
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!---------------------------------------------->
+    <!-- Your own JavaScript functions go here    -->
+    <!---------------------------------------------->
+
+    <!-- Link to scripts of your own -->
+
+</body>
+
+</html>

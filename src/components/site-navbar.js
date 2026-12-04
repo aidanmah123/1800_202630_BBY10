@@ -1,5 +1,5 @@
 import { logoutUser, onAuthReady } from "../authentication.js";
-
+import logoUrl from "../../images/timecapsulelogo.png";
 class SiteNavbar extends HTMLElement {
     constructor() {
         super();
@@ -33,7 +33,7 @@ class SiteNavbar extends HTMLElement {
                     <div class="navbar-brand">
                         <img
                             class="brand-logo"
-                            src="./images/timecapsulelogo.png"
+                            src="${logoUrl}"
                             alt="Time Capsule Logo"/>
                     </div>
                     <button

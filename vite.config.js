@@ -16,6 +16,7 @@ export default defineConfig({
                 "create-video.html",
                 "login.html",
                 "myletter.html",
+                "recievedletter.html",
                 "myvideo.html",
                 "sent-letter.html",
             ].map((page) => resolve(projectRoot, page)),
